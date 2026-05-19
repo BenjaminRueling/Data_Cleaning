@@ -1,0 +1,28 @@
+[project]
+name = "data-cleaning"
+version = "1.1.0"
+
+description = "This project focuses on data cleaning and preprocessing  
+workflows using pandas, and machine learning techniques to  
+handle missing values, transform raw datasets, correct inconsistent  
+data, and prepare structured data for analytics and predictive  
+modeling applications."
+
+authors = [
+    {name = "Benjamin Rüling",email = "benjirueling@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "chardet (==5.2.0)",
+    "fuzzywuzzy (==0.18.0)",
+    "matplotlib (==3.10.9)",
+    "numpy (==2.4.4)",
+    "pandas (==3.0.2)",
+    "seaborn (==0.13.2)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
